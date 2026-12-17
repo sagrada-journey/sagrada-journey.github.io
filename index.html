@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ساگرادا فامیلیا؛ از طبیعت تا معماری | Sagrada Família — An Architectural Journey</title>
+<meta name="description" content="سفری معماری به ساگرادا فامیلیا: هندسه، طبیعت، سازه، نور و جزئیات معماری. پروژه درس معماری جهان.">
+<meta property="og:title" content="Sagrada Família — An Architectural Journey">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,400&family=Inter:wght@400;600&family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>:root{--ivory:#f6f1e7;--paper:#fbf8f2;--ink:#2b2a28;--grey:#5d5a55;--stone:#d9cfbd;--stone2:#c9bba3;--terra:#a8573a;--gold:#b08d4a;--line:rgba(43,42,40,.16);--serif:"Cormorant Garamond","Times New Roman",serif;--fa:"Vazirmatn",Tahoma,sans-serif;--sans:"Inter","Vazirmatn",system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+@media (prefers-color-scheme:dark){:root{--ivory:#1f1d1a;--paper:#25231f;--ink:#efe8da;--grey:#b3ab9c;--stone:#3b372f;--stone2:#4b453a;--terra:#d98466;--gold:#d2ad66;--line:rgba(239,232,218,.18)}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--ivory);color:var(--ink);font:400 1.08rem/2.1 var(--fa);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.en{direction:ltr;unicode-bidi:isolate;font-family:var(--sans)}
+a{color:inherit}img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+#bar{position:fixed;top:0;inset-inline:0;height:3px;z-index:60;background:linear-gradient(90deg,var(--terra),var(--gold));transform-origin:right;transform:scaleX(0)}
+nav.top{position:fixed;top:3px;inset-inline:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:.5rem clamp(1rem,4vw,3rem);backdrop-filter:blur(12px);background:color-mix(in srgb,var(--ivory) 78%,transparent);border-bottom:1px solid var(--line);font-size:.86rem}
+nav.top b{font:600 1rem var(--serif);letter-spacing:.18em;direction:ltr}
+nav.top ul{display:flex;gap:clamp(.6rem,2vw,1.6rem);list-style:none;padding:0}
+nav.top a{text-decoration:none;color:var(--grey);padding:.2rem 0;border-bottom:1px solid transparent;transition:.3s}
+nav.top a:hover,nav.top a.on{color:var(--ink);border-color:var(--terra)}
+nav.top small{display:block;font:.6rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;opacity:.6;direction:ltr;text-align:center}
+#dots{position:fixed;inset-inline-start:1rem;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:10px}
+#dots a{width:9px;height:9px;border-radius:50%;border:1px solid var(--grey);display:block;transition:.3s}
+#dots a.on{background:var(--terra);border-color:var(--terra);transform:scale(1.5)}
+@media(max-width:860px){#dots{display:none}nav.top ul{gap:.7rem}nav.top small{display:none}nav.top b{display:none}}
+.hero{min-height:100svh;position:relative;display:grid;align-items:end;color:#fbf6ea;background:linear-gradient(160deg,#6d6252,#2b2a28);overflow:hidden}
+.hero .bg{position:absolute;inset:-6% 0;will-change:transform}.hero .bg figure,.hero .bg img{width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,18,15,.88),rgba(20,18,15,.15) 60%,rgba(20,18,15,.45))}
+.hero .in{position:relative;z-index:2;padding:clamp(1.2rem,6vw,5rem);padding-bottom:5.5rem;max-width:1200px}
+.hero h1{font:500 clamp(2.6rem,10vw,8.2rem)/.95 var(--serif);letter-spacing:.04em;direction:ltr;text-align:left}
+.hero h1 span{display:block;font-size:.28em;letter-spacing:.5em;margin-top:1.2rem;color:var(--gold)}
+.hero .meta{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.4rem 2rem;font:.82rem var(--sans);letter-spacing:.14em;text-transform:uppercase;direction:ltr}
+.hero p.lead{margin-top:1.2rem;max-width:36rem;font-size:1.15rem;opacity:.92}
+.scroll{position:absolute;z-index:3;bottom:1.4rem;left:50%;width:1px;height:56px;background:linear-gradient(var(--gold),transparent);animation:sc 2.2s infinite}
+@keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));border-block:1px solid var(--line);background:var(--paper)}
+.facts div{padding:1.4rem 1.6rem;border-inline-end:1px solid var(--line)}.facts dt{font:.7rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--terra)}.facts dd{font-weight:600;line-height:1.7}
+section.ch{position:relative;padding:clamp(4rem,10vw,9rem) clamp(1.2rem,6vw,5rem)}
+.w{max-width:1180px;margin-inline:auto}
+.num{font:300 clamp(5rem,16vw,13rem)/.8 var(--serif);color:transparent;-webkit-text-stroke:1px var(--stone2);direction:ltr;display:block;text-align:start;margin-bottom:-.15em}
+.kicker{font:.72rem var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--terra);direction:ltr;text-align:start}
+h2{font:800 clamp(1.8rem,4.6vw,3.4rem)/1.35 var(--fa);margin:.4rem 0 1.4rem}
+h2 em{display:block;font:italic 400 .5em/1.3 var(--serif);color:var(--gold);direction:ltr;text-align:start;letter-spacing:.03em}
+h3{font:700 1.3rem var(--fa);margin:2rem 0 .3rem}
+.txt p{max-width:42rem;margin-bottom:1.1rem}.txt p:first-of-type:first-line{font-weight:600}
+.src{font:.78rem/1.8 var(--sans);color:var(--grey);border-top:1px solid var(--line);padding-top:.8rem;margin-top:2rem;max-width:42rem}
+.src a{color:var(--terra)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,5vw,5rem);align-items:center}
+.split.rev{grid-template-columns:.95fr 1.05fr}
+@media(max-width:860px){.split,.split.rev{grid-template-columns:1fr}}
+figure.ph{position:relative;background:var(--stone);overflow:hidden;aspect-ratio:var(--r,3/2);cursor:zoom-in}
+figure.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),opacity .8s;opacity:0}
+figure.ph img.ok{opacity:1}figure.ph:hover img{transform:scale(1.04)}
+figure.ph.miss{cursor:default;background:repeating-linear-gradient(135deg,var(--stone),var(--stone) 14px,var(--stone2) 14px,var(--stone2) 15px);display:grid;place-items:center;text-align:center;padding:1rem;font:.85rem/1.7 var(--fa);color:var(--grey)}
+figure.ph.miss a{color:var(--terra);font-family:var(--sans)}
+figcaption.cap{font:.78rem/1.7 var(--sans);color:var(--grey);margin-top:.6rem;direction:ltr;text-align:start}
+figcaption.cap b{color:var(--ink);font-weight:600}
+.full{margin-inline:calc(-1*clamp(1.2rem,6vw,5rem));margin-block:3rem}.full figure.ph{aspect-ratio:21/9}.full figcaption.cap{padding-inline:clamp(1.2rem,6vw,5rem)}
+@media(max-width:700px){.full figure.ph{aspect-ratio:4/3}}
+.tint{background:var(--paper)}.dark{background:#242220;color:#efe8da;--line:rgba(239,232,218,.18);--grey:#b3ab9c}.dark .num{-webkit-text-stroke-color:#4b453a}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}*{animation:none!important}}
+.tl{display:flex;margin-top:2.5rem;position:relative;direction:rtl}.tl:before{content:"";position:absolute;top:7px;inset-inline:0;height:1px;background:var(--line)}
+.tl div{flex:1;padding-top:1.6rem;position:relative;font-size:.92rem;line-height:1.8}.tl div:before{content:"";position:absolute;top:0;inset-inline-start:0;width:15px;height:15px;border-radius:50%;background:var(--ivory);border:2px solid var(--terra);transition:.4s}
+.tl div:hover:before{background:var(--terra)}.tl b{display:block;font:600 1.6rem var(--serif);color:var(--terra)}
+@media(max-width:700px){.tl{flex-direction:column;gap:1.2rem}.tl:before{display:none}.tl div{padding:0 2rem 0 0}.tl div:before{top:.6rem}}
+.dg{background:var(--paper);border:1px solid var(--line);padding:clamp(1rem,3vw,2rem);position:relative}
+.dg svg{width:100%;height:auto;display:block}.dg .t{font:.7rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin-bottom:.6rem;direction:ltr}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+button.b{font:600 .85rem var(--fa);padding:.5rem 1.1rem;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:.3s}
+button.b:hover,button.b.on{background:var(--ink);color:var(--ivory)}
+input[type=range]{width:100%;accent-color:var(--terra)}
+.info{min-height:5.5rem;padding:1rem 1.2rem;border-inline-start:3px solid var(--terra);background:var(--ivory);font-size:.97rem;line-height:1.9;margin-top:1rem}
+.hot{cursor:pointer}.hot .z{fill:var(--stone);stroke:var(--ink);stroke-width:1.2;transition:.35s}.hot:hover .z,.hot:focus .z,.hot.on .z{fill:var(--terra);fill-opacity:.55}
+.lbl{font:600 11px var(--fa);fill:var(--ink);pointer-events:none}
+.flow{stroke:var(--terra);stroke-width:2.5;fill:none;stroke-dasharray:7 8;animation:fl 1.4s linear infinite}@keyframes fl{to{stroke-dashoffset:-30}}
+.tw{transition:.5s var(--ease);fill:var(--stone2);stroke:var(--ink);stroke-width:1}.tw.on{fill:var(--terra)}.tw.off{opacity:.25}
+.fac{display:flex;gap:6px;height:min(72vh,620px);margin-top:2.5rem}
+.fac article{flex:1;position:relative;overflow:hidden;transition:flex .8s var(--ease);background:var(--stone);color:#fbf6ea;display:flex;align-items:flex-end;cursor:pointer}
+.fac article:hover,.fac article:focus-within,.fac article.on{flex:3.2}
+.fac figure.ph{position:absolute;inset:0;aspect-ratio:auto;height:100%}
+.fac article:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,18,15,.85),transparent 65%);pointer-events:none}
+.fac .tx{position:relative;z-index:2;padding:1.4rem;line-height:1.8;font-size:.95rem}.fac .tx h3{margin:0;font-size:1.35rem}.fac .tx small{font:.7rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block;direction:ltr;text-align:start}
+.fac .tx p{max-height:0;overflow:hidden;transition:max-height .8s var(--ease)}.fac article:hover p,.fac article.on p{max-height:260px}
+@media(max-width:860px){.fac{flex-direction:column;height:auto}.fac article{min-height:240px}.fac article p{max-height:none!important}}
+table.cmp{width:100%;border-collapse:collapse;margin-top:2.5rem;font-size:.95rem;line-height:1.8;background:var(--paper)}.cmp th,.cmp td{padding:.8rem 1rem;border:1px solid var(--line);text-align:start;vertical-align:top}.cmp th{font:600 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--terra)}
+.scrollx{overflow-x:auto}
+.mats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:2rem}
+.mat{padding:1.4rem 1rem;color:#fff;min-height:140px;display:flex;flex-direction:column;justify-content:flex-end;font-size:.9rem;line-height:1.6;transition:transform .5s var(--ease)}.mat:hover{transform:translateY(-8px)}.mat b{font-size:1.1rem}.mat span{font:.7rem var(--sans);letter-spacing:.15em;opacity:.85;direction:ltr;text-align:start}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin-top:2rem;border:1px solid var(--line)}.vs div{background:var(--paper);padding:1.5rem}.vs h4{font:.72rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin-bottom:.5rem;direction:ltr}
+@media(max-width:600px){.vs{grid-template-columns:1fr}}
+.quote{font:800 clamp(1.5rem,4vw,2.8rem)/1.7 var(--fa);max-width:58rem;margin:2rem auto 0;text-align:center}
+.ring{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin:2.5rem 0}.ring span{border:1px solid var(--gold);color:var(--gold);padding:.4rem 1.2rem;border-radius:99px;font:.85rem var(--sans);letter-spacing:.14em;text-transform:uppercase;animation:pu 4s infinite}.ring span:nth-child(2n){animation-delay:.6s}.ring span:nth-child(3n){animation-delay:1.2s}@keyframes pu{50%{background:rgba(176,141,74,.22)}}
+footer{background:#1b1a18;color:#d9cfbd;padding:5rem clamp(1.2rem,6vw,5rem) 3rem;font-size:.92rem;line-height:1.9}
+footer h2{font-size:2rem;color:#efe8da}footer ol{padding-inline-start:1.4rem}footer li{margin-bottom:.6rem}footer a{color:var(--gold);word-break:break-all}footer .en{font-size:.82rem}
+.credit{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #3b372f;text-align:center;font-size:1.05rem}.credit b{color:#efe8da}
+#lb{position:fixed;inset:0;z-index:100;background:rgba(15,14,12,.94);display:none;place-items:center;padding:2rem}#lb.on{display:grid}#lb img{max-height:82vh;max-width:94vw;object-fit:contain}#lb p{color:#d9cfbd;font:.8rem var(--sans);margin-top:.8rem;text-align:center;direction:ltr}#lb button{position:absolute;top:1rem;inset-inline-end:1.2rem;background:none;border:0;color:#fff;font-size:2.2rem;cursor:pointer}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:2rem}.gal figure.ph{aspect-ratio:4/3}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav class="top" aria-label="ناوبری اصلی">
+<b>SAGRADA FAMÍLIA</b>
+<ul>
+<li><a href="#top" data-s="top">خانه<small>Home</small></a></li>
+<li><a href="#ch2" data-s="ch2 ch3 ch4">معماری<small>Architecture</small></a></li>
+<li><a href="#ch5" data-s="ch5">نماها<small>Facades</small></a></li>
+<li><a href="#ch6" data-s="ch6 ch7">سازه<small>Structure</small></a></li>
+<li><a href="#ch8" data-s="ch8 ch9">نور و فضا<small>Light &amp; Space</small></a></li>
+<li><a href="#ch10" data-s="ch10 refs">جمع‌بندی<small>Conclusion</small></a></li>
+</ul>
+</nav>
+<div id="dots" aria-hidden="true"></div>
+
+<header class="hero" id="top">
+<div class="bg"><figure class="ph" data-img="hero" style="--r:auto"></figure></div>
+<div class="in">
+<h1 class="en">SAGRADA FAMÍLIA<span>AN ARCHITECTURAL JOURNEY</span></h1>
+<div class="meta"><span>Barcelona, Spain</span><span>Antoni Gaudí</span><span>1882–Present</span></div>
+<p class="lead rv">کاوشی در هندسه، طبیعت، سازه، نور و جزئیات معماری.<br><span class="en" style="font-size:.9rem;opacity:.8">An exploration of geometry, nature, structure, light, and architectural detail.</span></p>
+</div>
+<div class="scroll" aria-hidden="true"></div>
+</header>
+
+<main>
+<dl class="facts">
+<div><dt>معمار · Architect</dt><dd>آنتونی گائودی</dd></div>
+<div><dt>مکان · Location</dt><dd>بارسلونا، اسپانیا</dd></div>
+<div><dt>شروع ساخت · Start</dt><dd>۱۸۸۲ میلادی</dd></div>
+<div><dt>کاربری · Use</dt><dd>کلیسای کاتولیک</dd></div>
+<div><dt>برج مرکزی · Central tower</dt><dd>۱۷۲٫۵ متر</dd></div>
+</dl>
+
+<!-- 01 -->
+<section class="ch" id="ch1" data-title="داستان شکل‌گیری"><div class="w">
+<span class="num rv">01</span><div class="kicker">The Story Behind the Basilica</div>
+<h2 class="rv">۱. داستان شکل‌گیری یک شاهکار معماری</h2>
+<div class="split"><div class="txt rv">
+<p>ساگرادا فامیلیا یکی از شناخته‌شده‌ترین آثار معماری جهان و از مهم‌ترین نمادهای شهر بارسلونا است. این بنا در نگاه نخست به‌عنوان یک کلیسای عظیم شناخته می‌شود، اما با بررسی دقیق‌تر، مجموعه‌ای پیچیده از فرم‌های هندسی، ساختارهای طبیعی، مجسمه‌سازی و نوآوری‌های مهندسی را در خود جای داده است.</p>
+<p>ساخت این کلیسا در سال ۱۸۸۲ آغاز شد. طرح اولیه آن توسط فرانسیسکو دِ پائولا دل ویار تهیه شده بود، اما یک سال بعد آنتونی گائودی مسئولیت پروژه را برعهده گرفت و مسیر طراحی آن را به‌طور اساسی تغییر داد.</p>
+<p>گائودی به‌تدریج طرح اولیه را به اثری متفاوت تبدیل کرد؛ بنایی که در آن معماری تنها به ساخت دیوار، ستون و سقف محدود نمی‌شد، بلکه طبیعت، هندسه، نور و مفاهیم مذهبی در یک نظام واحد قرار می‌گرفتند.</p>
+<p>ساخت پروژه در طول زندگی گائودی ادامه داشت، اما او در سال ۱۹۲۶ درگذشت و تنها بخشی از طرح نهایی را به مرحله اجرا رسانده بود. پس از آن، معماران و مهندسان نسل‌های بعد با استفاده از نقشه‌ها، ماکت‌ها و اسناد باقی‌مانده، کار را ادامه دادند.</p>
+<p>در سال ۲۰۲۶، با تکمیل بخش نهایی صلیب برج مرکزی مسیح، ارتفاع آن به ۱۷۲٫۵ متر رسید؛ بااین‌حال، بخش‌هایی از پروژه همچنان در حال تکمیل هستند.</p>
+</div><div class="rv d1"><figure class="ph" data-img="ext" style="--r:4/5"></figure></div></div>
+<div class="tl rv"><div><b>1882</b>آغاز ساخت بر پایه طرح دل ویار</div><div><b>1883</b>گائودی مسئولیت پروژه را می‌پذیرد</div><div><b>1926</b>درگذشت گائودی؛ ادامه کار با نقشه‌ها، ماکت‌ها و اسناد</div><div><b>2026</b>تکمیل صلیب برج مرکزی مسیح (۱۷۲٫۵ متر)؛ ساخت همچنان ادامه دارد</div></div>
+<p class="src">منابع مرتبط: [1] [9] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 02 -->
+<section class="ch tint" id="ch2" data-title="گائودی و زبان طبیعت"><div class="w">
+<span class="num rv">02</span><div class="kicker">Gaudí and the Language of Nature</div>
+<h2 class="rv">۲. فلسفه معماری گائودی؛ طبیعت به‌عنوان منبع طراحی<em>Gaudí and the Language of Nature</em></h2>
+<div class="split rev"><div class="dg rv"><div class="t">Hanging-chain model · schematic</div>
+<svg viewBox="0 0 400 260" role="img" aria-label="زنجیر آویخته و وارونه‌شدن آن به شکل قوس فشاری">
+<line x1="40" y1="30" x2="360" y2="30" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="4 5"/>
+<g id="chain" style="transform-box:fill-box;transform-origin:center;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)">
+<path d="M40 30 Q200 250 360 30" fill="none" stroke="var(--terra)" stroke-width="2.5"/>
+<g fill="var(--ink)"><circle cx="40" cy="30" r="4"/><circle cx="360" cy="30" r="4"/><circle cx="120" cy="108" r="3.5"/><circle cx="200" cy="140" r="3.5"/><circle cx="280" cy="108" r="3.5"/><circle cx="76" cy="62" r="3"/><circle cx="324" cy="62" r="3"/></g></g>
+<text id="chainT" x="200" y="248" text-anchor="middle" class="lbl">کشش (زنجیر آویخته)</text></svg>
+<div class="btns"><button class="b" id="flip">وارونه‌کردن مدل ↕</button></div></div>
+<div class="txt rv d1">
+<p>برای فهم معماری ساگرادا فامیلیا، باید با نگرش گائودی به طبیعت آشنا شویم.</p>
+<p>گائودی طبیعت را تنها مجموعه‌ای از فرم‌های زیبا نمی‌دانست، بلکه آن را نظامی از روابط هندسی و سازه‌ای در نظر می‌گرفت. در طبیعت، هر عنصر براساس نیازهای ساختاری و عملکردی خود شکل می‌گیرد؛ شاخه‌های درخت در جهت‌های مختلف رشد می‌کنند، ریشه‌ها نیرو را منتقل می‌کنند و فرم کلی درخت حاصل هماهنگی میان اجزای آن است.</p>
+<p>گائودی تلاش کرد این منطق را وارد معماری کند. به همین دلیل، در ساگرادا فامیلیا ستون‌ها مانند تنه درختان منشعب می‌شوند، سقف‌ها از سطوح هندسی پیچیده تشکیل شده‌اند و فرم برخی عناصر تزئینی از گیاهان و ساختارهای طبیعی الهام گرفته است.</p>
+<p>یکی از روش‌های مهم طراحی او استفاده از مدل‌های آویخته زنجیری بود. زنجیرها تحت تأثیر نیروی گرانش، فرم منحنی طبیعی ایجاد می‌کردند و با وارونه‌کردن مدل، شکل‌هایی مناسب برای سازه‌های فشاری به دست می‌آمد.</p>
+<p>این روش نشان می‌دهد که گائودی به‌جای طراحی صرفاً براساس ظاهر، تلاش می‌کرد فرم معماری را از منطق نیروها و رفتار سازه استخراج کند.</p>
+</div></div>
+<div class="full rv"><figure class="ph" data-img="gaudi"></figure></div><div class="gal rv" data-gal="g2"></div>
+<p class="src">منابع مرتبط: [8] [9] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 03 -->
+<section class="ch" id="ch3" data-title="پلان و سازمان‌دهی"><div class="w">
+<span class="num rv">03</span><div class="kicker">Spatial Organization and Floor Plan</div>
+<h2 class="rv">۳. پلان و سازمان‌دهی فضایی؛ هندسه یک صلیب عظیم<em>Spatial Organization and Floor Plan</em></h2>
+<div class="txt rv">
+<p>پلان ساگرادا فامیلیا براساس الگوی صلیب لاتین طراحی شده است؛ الگویی که در بسیاری از کلیساهای تاریخی اروپا دیده می‌شود.</p>
+<p>ساختار اصلی بنا شامل پنج شبستان طولی، یک محور عرضی و بخش محراب در انتهای محور اصلی است. شبستان مرکزی از چهار شبستان جانبی بلندتر و گسترده‌تر است و نقش اصلی را در سازمان‌دهی فضای داخلی برعهده دارد.</p>
+<p>محور عرضی یا ترانسپت، پلان را به شکل صلیب درمی‌آورد و ارتباط میان بخش‌های مختلف ساختمان را برقرار می‌کند.</p>
+<p>در انتهای محور طولی، بخش آبس و محراب قرار دارند. آبس به‌صورت فضایی نیم‌دایره‌ای طراحی شده و در اطراف آن نمازخانه‌هایی قرار گرفته‌اند.</p>
+<p>این سازمان‌دهی فضایی باعث ایجاد سلسله‌مراتب مشخصی می‌شود؛ به‌طوری‌که حرکت از ورودی به سمت محراب، مخاطب را به‌تدریج از فضای عمومی‌تر به بخش اصلی و مقدس کلیسا هدایت می‌کند.</p>
+<p>نکته جالب این است که گائودی ساختار کلی و آشنای کلیساهای سنتی را حفظ کرد، اما در نحوه طراحی ستون‌ها، طاق‌ها، سقف و ارتباط میان اجزای داخلی تغییرات اساسی به وجود آورد.</p>
+</div>
+<div class="split rev" style="margin-top:2rem;align-items:start"><div class="dg rv"><div class="t">Latin cross plan · simplified schematic diagram</div>
+<svg id="plan" viewBox="0 0 400 560" role="group" aria-label="پلان شماتیک صلیب لاتین؛ برای دیدن توضیح روی هر بخش کلیک کنید">
+<g class="hot" tabindex="0" data-k="apse"><path class="z" d="M140 120 A60 60 0 0 1 260 120 Z"/><text class="lbl" x="200" y="108" text-anchor="middle">آبس و محراب</text></g>
+<g class="hot" tabindex="0" data-k="chap"><circle class="z" cx="120" cy="80" r="16"/><circle class="z" cx="200" cy="52" r="16"/><circle class="z" cx="280" cy="80" r="16"/></g>
+<g class="hot" tabindex="0" data-k="nave"><rect class="z" x="170" y="120" width="60" height="390"/><text class="lbl" x="200" y="190" text-anchor="middle">شبستان</text><text class="lbl" x="200" y="206" text-anchor="middle">مرکزی</text></g>
+<g class="hot" tabindex="0" data-k="side"><rect class="z" x="110" y="120" width="60" height="390"/><rect class="z" x="230" y="120" width="60" height="390"/><rect class="z" x="70" y="120" width="40" height="390"/><rect class="z" x="290" y="120" width="40" height="390"/></g>
+<g class="hot" tabindex="0" data-k="trans"><rect class="z" x="20" y="250" width="360" height="90"/><text class="lbl" x="200" y="300" text-anchor="middle">ترانسپت</text></g>
+<g class="hot" tabindex="0" data-k="entry"><rect class="z" x="140" y="510" width="120" height="26"/><text class="lbl" x="200" y="528" text-anchor="middle">ورودی (نمای جلال)</text></g>
+<text class="lbl" x="372" y="250" text-anchor="end">شرق · تولد</text><text class="lbl" x="28" y="250">غرب · مصائب</text>
+<path class="flow" d="M200 548 V90"/></svg>
+<p style="font-size:.8rem;color:var(--grey);line-height:1.7">نمودار ساده‌شده و غیرمقیاسی برای فهم سازمان فضایی است؛ برای نقشه دقیق به «Information Booklet — Layout of the Basilica» [4] مراجعه شود. خط چین نارنجی مسیر حرکت از ورودی تا محراب است.</p></div>
+<div class="rv d1"><div class="info" id="planInfo" aria-live="polite">روی بخش‌های پلان کلیک کنید یا با کلید Tab بین آن‌ها حرکت کنید.</div></div></div>
+<div class="gal rv" data-gal="g3"></div><p class="src">منابع مرتبط: [3] [4] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 04 -->
+<section class="ch tint" id="ch4" data-title="احجام و برج‌ها"><div class="w">
+<span class="num rv">04</span><div class="kicker">Volumetric Composition and Towers</div>
+<h2 class="rv">۴. ترکیب احجام و برج‌ها؛ حرکت معماری به سمت آسمان<em>Volumetric Composition and Towers</em></h2>
+<div class="split"><div class="txt rv">
+<p>یکی از ویژگی‌های شاخص ساگرادا فامیلیا، ترکیب حجمی پیچیده و تأکید بر عناصر عمودی است.</p>
+<p>بدنه اصلی کلیسا از حجمی گسترده تشکیل شده که برج‌های متعدد در اطراف و بخش مرکزی آن قرار گرفته‌اند. اختلاف ارتفاع این برج‌ها باعث ایجاد نوعی سلسله‌مراتب بصری می‌شود که نگاه را به سمت بلندترین نقطه ساختمان هدایت می‌کند.</p>
+<p>در طرح اصلی گائودی، ۱۸ برج در نظر گرفته شده است: دوازده برج مربوط به حواریون، چهار برج مربوط به انجیل‌نویسان، یک برج برای مریم مقدس و بلندترین برج برای مسیح.</p>
+<p>برج‌ها دارای بدنه‌هایی هستند که با افزایش ارتفاع تغییر فرم می‌دهند و به‌تدریج باریک‌تر می‌شوند. بازشوهای متعدد در بدنه، علاوه بر ایجاد ریتم بصری، به کاهش حس سنگینی حجم کمک می‌کنند.</p>
+<p>در بخش فوقانی برج‌ها، عناصر هندسی، تزئینات موزاییکی، نمادهای مذهبی و صلیب‌ها قرار دارند.</p>
+<p>از نظر معماری، برج‌ها تنها عناصر نمادین نیستند؛ بلکه نقش مهمی در هویت شهری ساختمان دارند و باعث می‌شوند ساگرادا فامیلیا از فواصل مختلف شهر قابل تشخیص باشد.</p>
+</div><div class="rv d1"><figure class="ph" data-img="west" style="--r:4/5"></figure></div></div>
+<div class="dg rv" style="margin-top:3rem"><div class="t">Tower hierarchy · 18 planned towers · not to scale</div>
+<div class="btns" id="twBtns"><button class="b on" data-g="all">همه</button><button class="b" data-g="ap">۱۲ حواری</button><button class="b" data-g="ev">۴ انجیل‌نویس</button><button class="b" data-g="ma">مریم مقدس</button><button class="b" data-g="je">مسیح</button></div>
+<svg id="tw" viewBox="0 0 640 280" role="img" aria-label="سلسله‌مراتب ۱۸ برج: حواریون، انجیل‌نویسان، مریم مقدس و مسیح"></svg>
+<div class="info" id="twInfo">برای دیدن سلسله‌مراتب، یک گروه را انتخاب کنید. ارتفاع‌ها فقط ترتیب نسبی را نشان می‌دهند، نه اندازه واقعی.</div></div>
+<div class="gal rv" data-gal="g4"></div><p class="src">منابع مرتبط: [1] [5] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 05 -->
+<section class="ch dark" id="ch5" data-title="سه نمای اصلی"><div class="w">
+<span class="num rv">05</span><div class="kicker">The Three Main Facades</div>
+<h2 class="rv">۵. سه نمای اصلی؛ سه روایت متفاوت در سنگ<em>The Three Main Facades</em></h2>
+<div class="txt rv"><p>یکی از جذاب‌ترین بخش‌های مطالعه ساگرادا فامیلیا، بررسی سه نمای اصلی آن است. هر نما دارای زبان بصری متفاوتی است و بخشی از داستان مذهبی بنا را روایت می‌کند.</p></div>
+<div class="fac rv">
+<article tabindex="0"><figure class="ph" data-img="nativity"></figure><div class="tx"><small>East · Nativity</small><h3>نمای تولد</h3><p>این نما در ضلع شرقی کلیسا قرار دارد و به تولد مسیح اختصاص یافته است. نمای تولد یکی از پرجزئیات‌ترین بخش‌های بناست و با استفاده از مجسمه‌های انسانی، حیوانات، گیاهان، برگ‌ها و عناصر طبیعی شکل گرفته است.</p></div></article>
+<article tabindex="0"><figure class="ph" data-img="passion"></figure><div class="tx"><small>West · Passion</small><h3>نمای مصائب</h3><p>این نما در ضلع غربی قرار دارد و به رنج و مصلوب‌شدن مسیح اختصاص یافته است. برخلاف نمای تولد، در این قسمت از فرم‌های ساده‌تر، خطوط تیز، سطوح خشن و ترکیب‌بندی هندسی استفاده شده است.</p></div></article>
+<article tabindex="0"><figure class="ph" data-img="glory"></figure><div class="tx"><small>South · Glory</small><h3>نمای جلال</h3><p>نمای جلال در ضلع جنوبی بنا قرار دارد و به‌عنوان ورودی اصلی کلیسا طراحی شده است. این نما نسبت به دو نمای دیگر هنوز بخش‌های تکمیل‌نشده بیشتری دارد.</p></div></article></div>
+<div class="txt" style="margin-top:3rem">
+<h3>نمای تولد (Nativity Facade)</h3>
+<p class="rv">این نما در ضلع شرقی کلیسا قرار دارد و به تولد مسیح اختصاص یافته است. نمای تولد یکی از پرجزئیات‌ترین بخش‌های بناست و با استفاده از مجسمه‌های انسانی، حیوانات، گیاهان، برگ‌ها و عناصر طبیعی شکل گرفته است.</p>
+<p class="rv">در این نما، مرز میان معماری و مجسمه‌سازی تقریباً از بین می‌رود. جزئیات سنگی نه‌تنها برای تزئین، بلکه برای انتقال مفاهیم و روایت داستان مذهبی به کار رفته‌اند.</p>
+<p class="rv">فرم‌های طبیعی و سطوح پرجزئیات باعث ایجاد سایه‌روشن‌های فراوان می‌شوند و ظاهر نما در شرایط مختلف نور تغییر می‌کند.</p>
+<h3>نمای مصائب (Passion Facade)</h3>
+<p class="rv">این نما در ضلع غربی قرار دارد و به رنج و مصلوب‌شدن مسیح اختصاص یافته است.</p>
+<p class="rv">برخلاف نمای تولد، در این قسمت از فرم‌های ساده‌تر، خطوط تیز، سطوح خشن و ترکیب‌بندی هندسی استفاده شده است.</p>
+<p class="rv">مجسمه‌های این نما توسط ژوزپ ماریا سوبیراکس طراحی شده‌اند و زبان هنری آن‌ها با آثار گائودی تفاوت دارد.</p>
+<p class="rv">این تضاد میان دو نما، نشان‌دهنده استفاده آگاهانه از فرم و جزئیات معماری برای انتقال مفاهیم متفاوت است.</p>
+<h3>نمای جلال (Glory Facade)</h3>
+<p class="rv">نمای جلال در ضلع جنوبی بنا قرار دارد و به‌عنوان ورودی اصلی کلیسا طراحی شده است.</p>
+<p class="rv">موضوع اصلی این نما، جلال الهی، رستاخیز و مسیر انسان به سوی خداست. در طرح آن، ورودی عظیمی همراه با عناصر معماری و مجسمه‌سازی پیش‌بینی شده است.</p>
+<p class="rv">این نما نسبت به دو نمای دیگر هنوز بخش‌های تکمیل‌نشده بیشتری دارد.</p></div>
+<div class="scrollx rv"><table class="cmp"><thead><tr><th>Facade</th><th>ضلع</th><th>موضوع</th><th>زبان بصری</th></tr></thead><tbody>
+<tr><td>Nativity</td><td>شرق</td><td>تولد مسیح</td><td>پرجزئیات، مجسمه‌های انسان و حیوان، گیاه و برگ؛ سایه‌روشن فراوان</td></tr>
+<tr><td>Passion</td><td>غرب</td><td>رنج و مصلوب‌شدن</td><td>فرم ساده، خطوط تیز، سطوح خشن؛ مجسمه‌ها اثر ژوزپ ماریا سوبیراکس</td></tr>
+<tr><td>Glory</td><td>جنوب</td><td>جلال الهی و رستاخیز</td><td>ورودی اصلی؛ بخش‌های تکمیل‌نشده بیشتر از دو نمای دیگر</td></tr></tbody></table></div>
+<p class="src">منابع مرتبط: [1] [6] [7] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 06 -->
+<section class="ch" id="ch6" data-title="ستون‌ها"><div class="w">
+<span class="num rv">06</span><div class="kicker">Branching Columns and Structural System</div>
+<h2 class="rv">۶. ستون‌ها؛ جنگلی از سنگ<em>Branching Columns and Structural System</em></h2>
+<div class="split"><div class="txt rv">
+<p>با ورود به فضای داخلی، ستون‌های منشعب یکی از نخستین عناصر قابل توجه هستند.</p>
+<p>گائودی در طراحی ستون‌ها از ساختار درختان الهام گرفته است. ستون‌ها از پایین شروع می‌شوند، در طول ارتفاع تغییر مقطع می‌دهند و در قسمت‌های بالایی به شاخه‌های متعدد تقسیم می‌شوند.</p>
+<p>این شاخه‌ها به بخش‌های مختلف سقف متصل می‌شوند و نیروهای واردشده از طاق‌ها را به سمت پایه‌ها انتقال می‌دهند.</p>
+<p>از نظر هندسی، مقاطع ستون‌ها در ارتفاع ثابت نیستند. در قسمت‌های مختلف از مقاطع چندضلعی استفاده شده و تعداد اضلاع تغییر می‌کند.</p>
+<p>این تغییر مقطع باعث ایجاد فرم‌هایی پیچیده و پویا می‌شود. همچنین در ستون‌های مختلف از مصالحی مانند گرانیت، بازالت و پورفیری استفاده شده است که با توجه به موقعیت و وظیفه سازه‌ای آن‌ها انتخاب شده‌اند.</p>
+<p>در نتیجه، ستون‌ها در این ساختمان هم‌زمان سه نقش دارند: انتقال نیرو، ایجاد نظم فضایی و شکل‌دهی به زیبایی داخلی.</p>
+</div><div class="rv d1"><figure class="ph" data-img="nave" style="--r:4/5"></figure></div></div>
+<div class="split rev" style="margin-top:3rem"><div class="dg rv"><div class="t">Force flow · schematic</div>
+<svg viewBox="0 0 300 300" role="img" aria-label="انتقال نیرو از طاق‌ها به شاخه‌ها، تنه ستون و پایه"><g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"><path d="M150 280V170M150 170L80 80M150 170L120 70M150 170L180 70M150 170L220 80"/></g>
+<path d="M30 70Q150 10 270 70" stroke="var(--gold)" stroke-width="3" fill="none"/><g class="flow" style="stroke-width:2"><path d="M60 64L80 84M120 40L120 74M180 40L180 74M240 64L220 84M80 84L150 172M120 74L150 172M180 74L150 172M220 84L150 172M150 172V278"/></g>
+<text class="lbl" x="150" y="25" text-anchor="middle">طاق‌ها</text><text class="lbl" x="165" y="230">تنه</text><text class="lbl" x="150" y="296" text-anchor="middle">پایه</text></svg>
+<p style="font-size:.8rem;color:var(--grey)">تصویر مفهومی، نه نقشه سازه‌ای.</p></div>
+<div class="dg rv d1"><div class="t">Changing cross-section · illustrative</div>
+<svg viewBox="0 0 200 200" role="img" aria-label="تغییر تعداد اضلاع مقطع ستون با ارتفاع"><polygon id="poly" fill="var(--terra)" fill-opacity=".35" stroke="var(--ink)" stroke-width="2"/></svg>
+<label style="font-size:.85rem">ارتفاع روی ستون: <b id="polyN"></b><input id="polyR" type="range" min="0" max="100" value="0" aria-label="ارتفاع روی ستون"></label>
+<p style="font-size:.8rem;color:var(--grey)">فقط برای نمایش مفهوم «تغییر تعداد اضلاع»؛ تعداد و ترتیب واقعی را از [8] ببینید.</p></div></div>
+<div class="gal rv" data-gal="g6"></div><p class="src">منابع مرتبط: [2] [8] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 07 -->
+<section class="ch tint" id="ch7" data-title="سقف و طاق‌ها"><div class="w">
+<span class="num rv">07</span><div class="kicker">Vaults, Ceilings, and Geometry</div>
+<h2 class="rv">۷. سقف و طاق‌ها؛ هندسه در خدمت سازه<em>Vaults, Ceilings, and Geometry</em></h2>
+<div class="txt rv">
+<p>سقف ساگرادا فامیلیا از پیچیده‌ترین قسمت‌های معماری آن محسوب می‌شود.</p>
+<p>گائودی به‌جای استفاده صرف از طاق‌های متداول معماری گوتیک، از مجموعه‌ای از سطوح هندسی مانند هذلولوی‌ها و سهمی‌وارها استفاده کرد.</p>
+<p>این فرم‌ها با وجود ظاهر پیچیده، دارای منطق هندسی مشخصی هستند و می‌توان آن‌ها را با خطوط مستقیم در فضا تعریف کرد.</p>
+<p>یکی از ویژگی‌های مهم این هندسه‌ها، ارتباط میان فرم و سازه است. شکل طاق‌ها به انتقال نیروها کمک می‌کند و در عین حال سطحی مناسب برای ایجاد بازشوهای نورگیر فراهم می‌آورد.</p>
+<p>بازشوهای موجود در سقف اجازه می‌دهند نور طبیعی از قسمت‌های بالایی وارد بنا شود. به این ترتیب، سقف تنها یک پوشش ساختمانی نیست؛ بلکه بخشی از سیستم نورپردازی طبیعی و سازمان‌دهی فضای داخلی محسوب می‌شود.</p></div>
+<div class="split" style="margin-top:2.5rem"><div class="dg rv"><div class="t">Hyperboloid · built from straight lines</div><svg id="hyp" viewBox="0 0 300 300" role="img" aria-label="هذلولوی از خطوط مستقیم"></svg>
+<label style="font-size:.85rem">چرخش خطوط <input id="hypR" type="range" min="0" max="100" value="0" aria-label="میزان چرخش"></label></div>
+<div class="dg rv d1"><div class="t">Hyperbolic paraboloid · ruled surface</div><svg id="par" viewBox="0 0 300 300" role="img" aria-label="سهمی‌وار از خطوط مستقیم"></svg>
+<label style="font-size:.85rem">خمیدگی <input id="parR" type="range" min="0" max="100" value="60" aria-label="میزان خمیدگی"></label></div></div>
+<div class="full rv"><figure class="ph" data-img="vault"></figure></div><div class="gal rv" data-gal="g7"></div>
+<p class="src">منابع مرتبط: [2] [8] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 08 -->
+<section class="ch" id="ch8" data-title="نور و شیشه‌های رنگی"><div class="w">
+<span class="num rv">08</span><div class="kicker">Light, Stained Glass, and Interior Space</div>
+<h2 class="rv">۸. نور و شیشه‌های رنگی؛ تبدیل نور به عنصر معماری<em>Light, Stained Glass, and Interior Space</em></h2>
+<div class="split"><div class="txt rv">
+<p>نور یکی از مهم‌ترین عناصر طراحی فضای داخلی ساگرادا فامیلیا است.</p>
+<p>گائودی از پنجره‌های بزرگ و شیشه‌های رنگی استفاده کرد تا نور طبیعی به بخشی از تجربه فضایی کلیسا تبدیل شود.</p>
+<p>شیشه‌ها با رنگ‌های مختلف طراحی شده‌اند و هنگام عبور نور خورشید، رنگ آن را تغییر می‌دهند. در بخش‌هایی از ساختمان رنگ‌های گرم مانند قرمز، نارنجی و زرد غالب هستند و در قسمت‌های دیگر رنگ‌های سرد مانند آبی و سبز دیده می‌شوند.</p>
+<p>جهت‌گیری پنجره‌ها باعث می‌شود نور صبح و عصر کیفیت متفاوتی داشته باشد. در نتیجه، فضای داخلی در ساعات مختلف روز تغییر می‌کند.</p>
+<p>این تغییرپذیری باعث شده نور فقط یک عامل روشنایی نباشد؛ بلکه به‌عنوان عنصری فعال در شکل‌گیری حس فضا و تأکید بر عناصر معماری عمل کند.</p></div>
+<div class="dg rv d1"><div class="t">Warm / cool glass · schematic</div><svg id="lt" viewBox="0 0 300 260" role="img" aria-label="پنجره‌های رنگی گرم و سرد و پرتو نور">
+<defs><linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8442b"/><stop offset=".5" stop-color="#e08a2e"/><stop offset="1" stop-color="#e8c24a"/></linearGradient><linearGradient id="gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d5e9c"/><stop offset="1" stop-color="#3f9a7a"/></linearGradient></defs>
+<polygon id="beam" fill="#fff3c4" opacity=".5"/><rect x="40" y="20" width="90" height="120" rx="45" fill="url(#gw)" stroke="var(--ink)"/><rect x="170" y="20" width="90" height="120" rx="45" fill="url(#gc)" stroke="var(--ink)"/>
+<rect x="20" y="200" width="260" height="6" fill="var(--ink)"/><text class="lbl" x="85" y="160" text-anchor="middle">گرم</text><text class="lbl" x="215" y="160" text-anchor="middle">سرد</text></svg>
+<label style="font-size:.85rem">صبح ← عصر <input id="ltR" type="range" min="0" max="100" value="20" aria-label="ساعت روز"></label>
+<p style="font-size:.8rem;color:var(--grey)">نمودار مفهومی؛ جهت‌گیری واقعی پنجره‌ها در [1] [2] بررسی شود.</p></div></div>
+<div class="full rv"><figure class="ph" data-img="stained"></figure></div><div class="gal rv" data-gal="g8"></div>
+<p class="src">منابع مرتبط: [1] [2] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 09 -->
+<section class="ch tint" id="ch9" data-title="مصالح و فناوری"><div class="w">
+<span class="num rv">09</span><div class="kicker">Materials and Construction Technology</div>
+<h2 class="rv">۹. مصالح و فناوری ساخت؛ پیوند سنت و مهندسی معاصر<em>Materials and Construction Technology</em></h2>
+<div class="split"><div class="txt rv">
+<p>در ساخت ساگرادا فامیلیا از مصالح مختلفی استفاده شده است. سنگ‌هایی مانند ماسه‌سنگ، گرانیت، بازالت و پورفیری در بخش‌های مختلف بنا به کار رفته‌اند.</p>
+<p>انتخاب سنگ‌ها بر اساس ویژگی‌هایی مانند مقاومت، دوام و کاربرد سازه‌ای صورت گرفته است.</p>
+<p>در دوره معاصر، مصالحی مانند بتن مسلح و فولاد نیز در ساخت بخش‌های جدیدتر مورد استفاده قرار گرفته‌اند.</p>
+<p>یکی از تفاوت‌های مهم میان دوره گائودی و دوره معاصر، روش طراحی و ساخت است. گائودی بیشتر از ماکت‌های فیزیکی، مدل‌های گچی و روش‌های تجربی استفاده می‌کرد؛ اما امروزه طراحی رایانه‌ای، مدل‌سازی سه‌بعدی و فناوری‌های پیشرفته تولید قطعات، نقش مهمی در ادامه پروژه دارند.</p>
+<p>این ترکیب باعث شده ساگرادا فامیلیا نمونه‌ای از ارتباط میان معماری تاریخی و فناوری مهندسی معاصر باشد.</p></div>
+<div class="rv d1"><figure class="ph" data-img="construction" style="--r:4/5"></figure></div></div>
+<div class="mats rv"><div class="mat" style="background:#b8975f"><b>ماسه‌سنگ</b><span>SANDSTONE</span></div><div class="mat" style="background:#7a7771"><b>گرانیت</b><span>GRANITE</span></div><div class="mat" style="background:#2c2c2e"><b>بازالت</b><span>BASALT</span></div><div class="mat" style="background:#7d3b3f"><b>پورفیری</b><span>PORPHYRY</span></div><div class="mat" style="background:#5f6670"><b>بتن مسلح و فولاد</b><span>REINFORCED CONCRETE · STEEL</span></div></div>
+<div class="vs rv"><div><h4>Gaudí's era</h4>ماکت‌های فیزیکی، مدل‌های گچی و روش‌های تجربی</div><div><h4>Contemporary</h4>طراحی رایانه‌ای، مدل‌سازی سه‌بعدی و فناوری‌های پیشرفته تولید قطعات</div></div>
+<div class="gal rv" data-gal="g9"></div><p class="src">منابع مرتبط: [8] [1] — <a href="#refs">فهرست منابع</a></p>
+</div></section>
+
+<!-- 10 -->
+<section class="ch dark" id="ch10" data-title="جمع‌بندی"><div class="w">
+<span class="num rv">10</span><div class="kicker">Architectural Legacy and Conclusion</div>
+<h2 class="rv">۱۰. جمع‌بندی؛ معماری فراتر از فرم<em>Architectural Legacy and Conclusion</em></h2>
+<div class="full rv"><figure class="ph" data-img="end"></figure></div>
+<div class="txt rv" style="margin-inline:auto">
+<p>ساگرادا فامیلیا را نمی‌توان تنها با ارتفاع برج‌ها یا پیچیدگی نماهای آن تعریف کرد. اهمیت واقعی این بنا در ارتباط میان فرم، هندسه، سازه، مصالح و نور قرار دارد.</p>
+<p>گائودی توانست از ساختارهای طبیعی الهام بگیرد و آن‌ها را به زبان معماری تبدیل کند. در این بنا، ستون‌ها مانند درختان منشعب می‌شوند، طاق‌ها از هندسه‌های پیچیده شکل می‌گیرند و نور به یکی از عناصر اصلی طراحی فضا تبدیل می‌شود.</p>
+<p>ساگرادا فامیلیا نشان می‌دهد که معماری می‌تواند فراتر از ساخت یک فضای کاربردی باشد و به تجربه‌ای هنری، فضایی و معنایی تبدیل شود.</p></div>
+<div class="ring"><span>Nature</span><span>Geometry</span><span>Structure</span><span>Materials</span><span>Light</span><span>Space</span></div>
+<p class="quote rv">نه صرفاً یک بنای یادمانی، بلکه یک نظام معماری یکپارچه که در آن سازه، هندسه، نمادگرایی و نور با هم کار می‌کنند.</p>
+</div></section>
+</main>
+
+<footer id="refs" data-title="منابع"><div class="w">
+<h2>منابع و اعتبار تصاویر<em class="en" style="display:block;font:italic 1rem var(--serif);color:var(--gold)">References &amp; Image Credits</em></h2>
+<h3 style="color:#efe8da">منابع پژوهشی</h3>
+<ol class="en" style="direction:ltr;list-style:none;padding:0">
+<li>[1] Sagrada Família official website — <a href="https://sagradafamilia.org/en/history-of-the-temple">History of the Temple</a></li>
+<li>[2] Official Information Booklet — Structure and Shapes / Architecture of the Sagrada Família — <a href="https://sagradafamilia.org/documents/20142/1693659/SF_Booklet_04_20260227_digital_AF.pdf/6887364b-2f83-e9ae-006f-b3d08fba4428">PDF</a></li>
+<li>[3] Official Information Booklet — The Naves — <a href="https://sagradafamilia.org/documents/20142/1205286/SF_Booklet_09_20240405_digital_AF.pdf/2265c03c-0024-32c0-23aa-46accbf1c483">PDF</a></li>
+<li>[4] Official Information Booklet — Layout of the Basilica — <a href="https://sagradafamilia.org/documents/20142/1205286/SF_Booklet_02_20240405_digital_AF.pdf/8c94cef5-4413-6d3c-1f13-3e3f6c95e8b0">PDF</a></li>
+<li>[5] Official Information Booklet — Architecture of the Sagrada Família (same document as [2], as supplied in the brief)</li>
+<li>[6] UNESCO World Heritage Centre — Works of Antoni Gaudí — <a href="https://whc.unesco.org/en/list/320">whc.unesco.org/en/list/320</a>. The listing covers the Nativity Façade and the Crypt of the Basílica, not the whole building.</li>
+<li>[7] Catalan Cultural Heritage — <a href="https://patrimoni.gencat.cat/en/collection/sagrada-familia">patrimoni.gencat.cat</a></li>
+<li>[8] Sagrada Família blog — Columns: geometry, mechanics, materials — <a href="https://blog.sagradafamilia.org/en/columns-sagrada-familia-geometry-mechanics-materials-stone-forest/">blog.sagradafamilia.org</a></li>
+<li>[9] Antoni Gaudí Council — <a href="https://consellantonigaudi.cat/en/buildings/temple-expiatori-de-la-sagrada-familia/">Temple Expiatori de la Sagrada Família</a></li>
+<li>[10] Wikimedia Commons — <a href="https://commons.wikimedia.org/wiki/Category:Sagrada_Fam%C3%ADlia">Category: Sagrada Família</a> (image source)</li></ol>
+<h3 style="color:#efe8da">اعتبار تصاویر · Image credits</h3><p style="font-size:.85rem;opacity:.8">بیشتر تصاویر از Wikimedia Commons بارگذاری می‌شوند؛ نام عکاس و مجوز هر فایل در صفحه همان فایل (لینک زیر) آمده است. اگر فایلی لود نشود، لینک جایگزین ارائه‌شده توسط تیم پروژه استفاده می‌شود و حق انتشار آن‌ها با منبع اصلی است.</p>
+<ul id="credits" class="en" style="direction:ltr;list-style:none;padding:0"></ul>
+<div class="credit">تهیه‌کنندگان: <b>رادین رحیمی</b> و <b>آروین مدبر</b><br><span class="en" style="font-size:.8rem;opacity:.7">Produced by Radin Rahimi &amp; Arvin Modabber · World Architecture</span></div>
+</div></footer>
+<div id="lb" role="dialog" aria-modal="true" aria-label="نمایش تصویر"><button aria-label="بستن">×</button><div><img alt=""><p></p></div></div>
+<script>(()=>{"use strict";
+/* ---------- IMAGE REGISTRY ----------
+ u = image link supplied by the project author; fb = optional Wikimedia Commons fallback file. */
+const P="https://images.openai.com/static-rsc-4/",Q="?purpose=fullsize",C="https://commons.wikimedia.org/wiki/";
+const IMG={
+hero:{u:"MuJ0lfEjfROP_VPhhb84kiqKlpb_GXEd7o5IT-sjCa7SjDKJWHRsmbwH_YrDwjWI6cx2ZZjm3UZy8caHqelkm7ySfX9YJ9Ar-IQ2TFjTxxqGQwjqKyKyXKFzmawPSnijf7h1jvoaW6UeK2a41ke7FSLSAIa2iwC9OCeIdLzWYbNuYpW7IXJ5l26o5nrJX9DG",t:"La Sagrada Familia, Spain",fb:"Basílica i Temple Expiatori de la Sagrada Família.jpg"},
+ext:{u:"FIKn3OmOIs08e_AOqwdz7vy0LffVnrGv-aBGqlzqMTS3VO99xJaDN2YwsAQOB797nPxk_gFpEPJJgSuYnRaXxJ38ygDNW3fb2wuoT6dtOX90VIlT2XG6kB8ILFNOYRIKWPz_JrL8_5zKVTZw2hkL8z5WAEHIG5-6fiq_Gs8yNZbyhAU09TlmTouFceCtKaR0",t:"Sagrada Família: Die Unvollendete (DIE ZEIT)"},
+gaudi:{u:"_6N02nTEDFtu13WnfkTeVO2zczJMXuJQMoevs2i3t0i0Ew-jK7Wy4fQDo6yXfKEb-q6pQPGjITUy2aw3ORyrHFuUITSn6Sl6no0jnHclHBy0s7aVzVFHZL8JSkJVB6oooiuXlmUQ2on6sHDyY7IiGsrTjJNw3CI969Q9kSD9J0wzUpaG9CBPdiy3wibmiMXA",t:"La Sagrada Família – Gaudí and Structural Engineering (Bernard Smith)"},
+west:{u:"NMLLDABmlxQhf0ZCPGFhC6utPL5d7KrCR4vrbviOWpb4mn_OiRPn0XKXxOuRN2atQBgjGs3VMBGhHVEm0Fxj6odPu9a5bn2CYPb1Zo-XSAV4N-DaDs6Euf0-VEugtKAe2f-P_NAyxilZvMLZ0v6APt2SGsvGGhPgML9ty09E15xq27TTs3NIb5ZsN9Chl-yP",t:"La Sagrada Familia – exterior and towers",fb:"Sagrada Familia 02.jpg"},
+passion:{u:"XFgORblSpXxruIS5XiN2EuX3FjMcZCFHll5Q5KpA9qtIMmJEwL7MPftvFd1ZCibQbJ709QmtZoBBaIy2vDTD7Xi0RrE3BFfnZIikmylAl4L0vb_McpFV0tXXFNkwxaxzVTjb28O4igC1CsQLI1mcbjwWqNMYFz32rUfa_rDdyE-N81o2XcKQQlWS1z0yvuGu",t:"Passion Facade of the Sagrada Familia",fb:"Sagfampassion.jpg"},
+nativity:{u:"S_RopLMFiGjjjfTsdPnkaM-apJ3q2TyIh7FiZBjUAFhq2lZyLqSsKCJkx-s_hHKk_EmLT0ELC0Vr5s78J6PatkLPV_8rDawlmuEKxb4OFJMqbVyECMPkoM2bvRm0dB_s5UgC9YRedCgY-KIy8cvRAjai9TAv7NKsC-N3v8D1l5-jh-ajoewqAM9SU_ByrRtX",t:"Sagrada Família Symbolism — Nativity Facade"},
+glory:{u:"pxHyKQtvInMqoT0VwTxM3p42H1LfsUDhTI-e3AVH132r__E3YNhJiFBVl0SzIZsrqRfxwfRQRA2MAjuXDOy4AWET2mkBaeKn7UFFZsQ25kdsrQIoHEkn2NqqWVe_ETUZzuXLQXyuhgO21CMmwrFB8G96aY0Dpt50_y23N1qCDZVXocvoJJq_FPfw2OrV7Nu7",t:"Glory Facade of the Sagrada Família"},
+nave:{u:"rVCMv8RVp8JmwOiht8tgqCVy1bViPPcR4guw_mF775NVezknvnMMeWPe6TlMDPaAd_qbTGq_PbKUwXwqZH0L5TNWPi46kf_ERXE1RtF17nyiC2rREOBMN7gqAXqq5CuneYbbEBS3UyrSPWoAC9jYQoULZ49VKsDFos5_pwGEOg6p3z8xmrVCrneq6nXxfy3z",t:"The columns of the Sagrada Familia",fb:"Lascar Central Nave - Sagrada Familia (4469342953).jpg"},
+vault:{u:"bdK3lBQwBSS1Pm8YrRTbM0aYydAkdBoBIwYg8PedV0EmENg5FMLy3GxfXOAp2JhRih9hsgv6VLPQoVkc2mcC1AdMEb6jv8E58tW0Fq7NGXJ6WSYVa2FOq_G2Pz5gs171kRuWhCTuMmDgdKZIxWxRhMD4Dl4lrr4H75cqzcNQYoMc1Mm5m5x-skOIu0SSqghW",t:"Vaults and ceiling — The Story of Sagrada Familia (ROST Architects)"},
+stained:{u:"N2CJioS5mEpi5JIbR6C2rDvwRuumaDk-fj-XcRaE49fdj2uY8jrFvEl9njYTkXnBaKy6HGC3uqpd1BlTHs0-7ayizVIeaeqTuGlGdvug86lJlJ9gdn7EKqiZV1tfHvBcrF4GVP85c4LS1qgMIbJQFXbuttZDOYyxMQOyBNV0llQBYo-OT3EMSK7j4yUBhB_F",t:"Sagrada Familia Light Guide: Best Time for Stained Glass"},
+construction:{u:"0DCiLuhMbAx7_gF7hFC4oav5b5Tn28Svi4cF-3mBowI9xtPqPom9SLpeFzjXwNQS31PmW4HtKlaJG8tW2wLyavJKMNkzw308Ktx9N_HfylBHJRnKE72aaAZcGitQfXj53HBTZ5vTyHsIoqzADKC454fUviHfoaLvBpcZJb2wO7Yu3xochFf24Oho40J-S3o1",t:"A Completion Date for Sagrada Familia, Helped by Technology"},
+end:{u:"43vZEohhWOJyQKtze6PyBf_wannilWxJqFmEl3TN9noFo8b9XoGzaNEScMB9toLTtNNk-fFKQXZ0ON0cwRKFxTMukfYHJV7j60j993uevcIq6sy8-dobtbCYy5GsFDbKtaxdNPTvt6gx0189xA3p8j6pC9SimGeyMETunXF9BVANShdOsKZ_BKYEb9DufMQC",t:"Structural Stone in Sagrada Familia Restoration (PAACADEMY)"}};
+const GAL={
+g2:[["_uO43ZtbY1RGXFx0jCEbpoWVAZNfhG1ixXzahANzocYp1a-8_13b_1rsqElxcuD8-R4qMmZO-d-tWiKsz72CUBsORyK2KqJBHxQgz8O6yqgSPTnuLNHDpPkt6JHxTogemVf0V50qmRhtbg74Qvf_7p0WR-yJGP8y0Qu-2ee6kZc3N2F5p9qAE6krlJFkODW4","Temple of the Sagrada Familia: Interior by Gaudi"],["zywsXRE_lC7T4gOFJEldluOKICiF4nH8G09MjBNz_yZSmA3_pkJuRYSN2-w1WJHk9dpshyarIeW2lY1BqFfXoY1_80-Uc1BUHKbueH_SAADhZPgpr-DRQ_2JSV4uURk-tSFBnrtE6B1Bcggjruq_YG53-Z23Xi1TbS8AiewD8LhSTlBn_loG2eldUnPhK1NA","Sagrada Familia Innen – Licht und Form"],["HmUEVvleOrf5rCddGHCfIrX0VGOvnA1ms4h7LfM1sOSyJ6Zew3N-MT9eanOwwxEHB4XWezShT6gE1bw_w1RzW8yG3CPTVzWwCi6iFfoWu1zpe9n4s1yeEdSR_qYqdfM95ixvxf7JTgAyzZSx_oiMY-mgP7SllGREGNq_pX1nnwEUT6Q0pQh4ER2xnAbbuiLu","Gaudí's Sagrada Familia Columns (Earthcache)"],["wpqWntgbScEId2aWu_U0GuUGGYW1yfWzAHvHLclRlighRQyjjCwbz8mUp9X9H_PYrqHdBcBvx0ojyJ7QrZ8vHZEBA0tHaxpx3t5e762s_gG1itvn_9-th1iGYxnL077ziVfSe-4BpU-IWsMc9E9-gkcrmqrSawFmJgQ52i2fe-lFvquvXCh0_oF2HWDbe4QK","La Barcelona de Gaudí"]],
+g6:[["myeTnKiAQS_S4ocrUSS8wmrTIvmeRP2O5_2KnOZwMCvodlqxpslfK-NnEAyl-sfSiJ66t_VFN0FZOliONocxTKQ3cPlAfEbzeF3XRSXmlO1Eh4Bp2tXcR5M8TROtfXKFY4Q2-5RQ0hxM3mStwng1lp1hHYSH8CG5s_iDBDZpyY5siqSXE_IuWO1JkmQX62ff","Interior columns (LuxBarcelona)"],["u6DaHx68RZs4-bj9WpRAXq9uFRxzF9kFbkFrHAqo3sewjstQP1wyxZGXq9ytSI15I5LnmjmiG83XkpP0Q3KG0rLr4Mkgy-gh-Ggm1GCUiCJK25qvIFvKxHvF5NVCvP8mnfsXey8gOlnUk50FIZQiJIjd9skhOUwiFQ_hK5YgC2FWPwynpiDe-ji4_KovsQcn","Gaudí and Structural Engineering (Bernard Smith)"]],
+g7:[["McM0UFY8yyeSxeO0TsMRX9mRRDERjFKCmIjeRxSuGnkuCFII68_OhcbqJCjwmsQ9nMI6cxpsZZeKa6HDI-hbLCxHmQrGqpTtwGdpDG_o8JMk83ryW6vSOIIuCO4xT16bYqGAFLPlDOQ2NpS33jP-rzGtSgeno8e8rrrmqc1PAd0XnrFsUSoiDy_ONsIbh9Rv","Ceiling openings (@sagradafamilia)"]],
+g8:[["ENuvwkPgjJfXpKUbBhIPAceXPrOH7bmRpgjVelYFxXNO6StCxep0b-Di098PrkLBCXaOBEbJ38z8XcpHFhgafn7-pa2lnnjYDIzjRkndW0dU88Ne-DkA2VPCQqQo76yKZOWO5-dx61DSkJDorC26_h9dPxu1A525-kO05fXlQRyqsrR4skraErV1tDZXqgKE","Spain architecture monument religion"],["3eerNbWuaRQDdZvOGnPjkOMsOla-IETWeZUbKrL00wYKUOiAr_xTkIW8bUglpho9Z0VVGIrflUDLLzOKp6ZiPERWlP5yjy84LuHMG5X7pNg706Lti0B_h5RFCWCX5212jkqJOtyNzZbqUzEz5avGu8hlANBfxv3A5PZcOyttJOs6iIf057zQqsjn5bjUpdqQ","Sagrada Familia Priority Access (GetYourGuide)"],["7Gv0lf-XRdGTeQ8LXr4w5ALWyeB1tg9nHo_Naq-zf8-hqOQWhOMkOMft5ZAbk2dwWuikzAf5jArgFZkSIOuB0MGhQ0Tr2BYVI6p5Q9n7MbXgqiCfFuE7XryJB7ROdtl3ukSf6vFIA9uSA4yD7dMB3Ncj8I1AjTMSGI6ZF7DxlzzD1875SgQ8CGoAxAoSxJ6F","El templo de la luz (Acerca Cultura)"],["yK6cpx6zTs4fW6NBg53XYt97_07IjkW47PCtNtXTNGvtfAjewAeZHt56s2itIarlZtkTtnQdmImd33tMnscy0rbnJMzc5GBVFbIR8JjmXAwxBdwIR-1EDOxjS7e_AKPMVZaFtB6oj0e0zpmvDpVQ0K1xSPOcYHXmOXzclXzH7zv_IUAo9b36Wtz6YOw4-Xkc","Stained glass (Trip.com)"],["7AbQeVcI2uty20dsCz6iMAR9cqHqFfDuzOsdqnLRbahAxZmtqz1794cvHh3simI6PSZm3ra8-vY20-moe8IXLTptJE56_wYZAk6oXzLvYFsdI5tO0w4aPX2IbTYPZJGfRQZ8ynB0jSd-XXjZzYK8QODAfi8KwTo4j3Q3nJtw_yf7G8m1z55r4eqHcYeqGuws","Photo gallery – Sagrada Família"],["dXw0gZf9H7IJ_gTQktf2Hiyb-kKi7kTx_peMsgZpAxAYBj_BGA0SI-2q6A4_4FkU_IQhcctfaJ6k0Iig4NTvL6Q58GjL-Uc0ayubrya6wv9-YsT9NJJQuQmXx2mXbCQKvQw9PeBeDb2_Egwgg3jAxBT19uusdJYz5NzrGZCgNvHRa935bbZc1pVzrUKVVBft","@sagradafamilia on X"],["UNy4E4B68gHaYC-i1fAwbqBPHQNxO_3hbavcs7HkP4OrK0C-Hsb7WYkW9-0Oa1fpLhZeUPY25wCIKpO6UfqcNfcZRw9YsrpFCgOV0zHqTtwZgSXy3w1JL5_e4FhF0PkEHGUzsjc-xH3i9PHHakZTKQLHMMBeDoMKsoSlzMG22meKlrawTcyQIfwZzwjVbQE-","Sagrada Familia (VIARAMI)"],["KxUnuRHv4C4yxDXeitAZ_iiGcZPlJndYJ2Z833-YCeeVTY4jIQf9x6MRv0TP_UelWSznu79jbLP8L985sA7RJ5g2VIfjyRbYx5L04zYziylReC8k3OxG-eMzyueJ_jKbM_NSToPPgWTNIkpgAVmR-WAt1qdKfbRxjd2exY1UFK9EBzr76sKFV1d1DC800F6v","@sagradafamilia on X"],["NnBxCicePxUyEiXOrnl5QJKPFVfCp6hlaKGDEDk3pCrG6dCy3cI4JhYgFOGbhO__rxaD5HWlE7NnLnh5R8HfFQdcdnWkulHeRLWJUjzJRn63uhUWnhgLhIMI7W02xzebnUyMDrVTEg2i5e8iUv4Am7TA-rFZ3YCRSOAUe0R6R7vWfTTcRSDI-YBaY58A_z34","Interior view (Photo12 / Valentin Wolf)"],["OTgtCvX65HFkCWplt3HFwHWpqRGsU7a3UBz3MKLAMjUc7QkgSvTMHU5al2DZe4n6nTty4EXTBwuzOWGv0yy66mSDM48Qi2l_EA-N4slPcT1OsvN0TGVxmpMZLjt7ahLWgBDE986Lv24CaI3QayqCoXAjgpbBn4cUO8KSUjTKlPlkoDaVR8O6U7T59KUIOiiA","Sagrada Familia night tour (NOL)"],["1Nb4gKaZ4mBUDOnMV_6AQZkwtOFvH8qCDZbuBkspNjLbCMQV14q6UbE0jYupHHfdB362L9WFTNVSOGRMCEgrdNtMU8SXKrWnwUM7YIbM_Veh7bfxTy8oC2TcnS-ydeSEP21Xkthr4OK6I9REe84uiz8ZN2h1fMpVgxD1JcXXfk87dQ38QUmFV_t3vKZN0jP5","Montserrat & Sagrada Familia Guided Tour"]],
+g9:[["CYun-NpFUdlxK7Z0RSrMo_yQ15Z-ylVeuT_DisItRKYcGHl3G6x6TsfiUL7Z78GUF23xfA8VXJD_PbFqM10sVM7zItn4ibss7sLEgV0j5kNoVwKv4jE_-obGt6F9EYFq2pZqrBpw3_r3TfFcmvySTecgLzzm3mSLGcYxebrMM5oyzkgMc3XZ8tznGd_7UPWO","Sagrada Familia (Arup)"]]};
+const CF={hero:"Exterior_of_the_Sagrada_Família.jpg",ext:"Exterior_of_the_Sagrada_Família_(1).jpg",gaudi:"Sagrada_Familia_columns.jpg",west:"Sagrada_Familia_Barcelona_2.jpg",passion:"Passion_Facade_of_the_Sagrada_Família.jpg",nativity:"Sagrada_Familia_nativity_facade.JPG",glory:"Sagrada_Família_Glory_Facade_2011.jpg",nave:"Sagrada_familia_interior_columna_00001.jpg",vault:"Barcelona_-_Sagrada_Familia_-_Ceiling_-_2016.jpg",stained:"Windows_inside_Sagrada_Família.jpg",construction:"Sagrada_familia_(detalle).jpg",end:"Sagrada_familia_interior.jpg"};
+Object.entries(CF).forEach(([k,f])=>IMG[k].f=f);
+GAL.g3=[[null,"Sagrada Família — plan view","SagradaFamiliaPlanView.jpg"]];
+GAL.g4=[[null,"Sagrada Família — tower detail","Sagrada_Familia_Barcelona_tower_detail_-_panoramio.jpg"]];
+GAL.g6.unshift([null,"Sagrada Família — columns of the central dome","Interior_Sagrada_Familia_-_Columnas_cúpula_central.jpg"]);
+GAL.g7.unshift([null,"Sagrada Família — looking up at the ceiling","Sagrada_Familia_looking_up_at_ceiling.jpg"]);
+GAL.g8.unshift([null,"Sagrada Família — interior","Sagrada_Familia_interior.jpg"]);
+GAL.g9.unshift([null,"Sagrada Família — tower and construction crane","Sagrada_Familia_tower_and_construction_crane_(18602128418).jpg"]);
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+$$(".gal").forEach(g=>GAL[g.dataset.gal].forEach((a,n)=>{const k=g.dataset.gal+"_"+n;IMG[k]={u:a[0],t:a[1],f:a[2]};const f=document.createElement("figure");f.className="ph";f.dataset.img=k;g.append(f)}));
+const cf=f=>C+"Special:FilePath/"+encodeURIComponent(f)+"?width=1600",list=d=>[d.f&&cf(d.f),d.u&&P+d.u+Q,d.fb&&cf(d.fb)].filter(Boolean),fp=f=>C+"File:"+encodeURIComponent(f);
+const miss=(el,d)=>{el.classList.add("miss");el.innerHTML='<div>تصویر بارگذاری نشد<br><a href="'+C+'Special:Search?search='+encodeURIComponent(d.t||"Sagrada Familia")+'&ns6=1" target="_blank" rel="noopener">Wikimedia Commons ↗</a></div>'};
+const lb=$("#lb"),lbi=$("img",lb),lbp=$("p",lb);
+const close=()=>{lb.classList.remove("on");document.body.style.overflow=""};
+lb.addEventListener("click",close);addEventListener("keydown",e=>e.key==="Escape"&&close());
+$$("figure.ph[data-img]").forEach(el=>{
+ const d=IMG[el.dataset.img];if(!d)return miss(el,{});
+ const i=new Image();i.alt=d.t;i.loading=el.closest(".hero")?"eager":"lazy";i.decoding="async";i.referrerPolicy="no-referrer";const L=list(d);let n=0;
+ i.src=L[0];i.onload=()=>i.classList.add("ok");
+ i.onerror=()=>{if(++n<L.length)i.src=L[n];else{i.remove();miss(el,d)}};el.append(i);
+ if(!el.closest(".hero,.gal,.fac")){const c=document.createElement("figcaption");c.className="cap";c.textContent=d.t+" · ";if(d.f){const a=document.createElement("a");a.href=fp(d.f);a.target="_blank";a.rel="noopener";a.textContent="Wikimedia Commons (photographer & license)";c.append(a)}el.insertAdjacentElement("afterend",c)}
+ el.addEventListener("click",()=>{if(!i.classList.contains("ok"))return;lbi.src=i.currentSrc||i.src;lbi.alt=d.t;lbp.textContent=d.t;lb.classList.add("on");document.body.style.overflow="hidden"});
+});
+const cr=$("#credits");Object.values(IMG).forEach(d=>{const l=document.createElement("li");l.textContent=d.t+" — ";if(d.f){const a=document.createElement("a");a.href=fp(d.f);a.target="_blank";a.rel="noopener";a.textContent=d.f;l.append(a)}else l.append("link supplied by project team");cr.append(l)});
+/* ---------- reveal / progress / nav ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&(e.target.classList.add("in"),io.unobserve(e.target))),{threshold:.12});
+$$(".rv").forEach(e=>io.observe(e));
+const secs=$$("section.ch,footer[id],#top"),dots=$("#dots"),bar=$("#bar"),navs=$$("nav.top a");
+secs.filter(s=>s.matches(".ch")).forEach(s=>{const a=document.createElement("a");a.href="#"+s.id;a.title=s.dataset.title;a.setAttribute("aria-label",s.dataset.title);dots.append(a)});
+const hb=$(".hero .bg");let tick=false;
+const upd=()=>{tick=false;const h=document.documentElement,p=scrollY/(h.scrollHeight-innerHeight||1);bar.style.transform="scaleX("+p+")";
+ if(scrollY<innerHeight&&!matchMedia("(prefers-reduced-motion:reduce)").matches)hb.style.transform="translateY("+scrollY*.12+"px)";
+ let cur="top";secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id||"top"});
+ $$("a",dots).forEach(a=>a.classList.toggle("on",a.hash==="#"+cur));
+ navs.forEach(a=>a.classList.toggle("on",a.dataset.s.split(" ").includes(cur)))};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
+/* ---------- ch2 chain ---------- */
+let fl=false;$("#flip").onclick=()=>{fl=!fl;$("#chain").style.transform=fl?"scaleY(-1)":"none";$("#chainT").textContent=fl?"فشار (قوس وارونه)":"کشش (زنجیر آویخته)";$("#flip").classList.toggle("on",fl)};
+/* ---------- ch3 plan ---------- */
+const PI={apse:"آبس: در انتهای محور طولی قرار دارد و به‌صورت فضایی نیم‌دایره‌ای طراحی شده است؛ محراب در همین بخش است.",chap:"نمازخانه‌ها: در اطراف آبس قرار گرفته‌اند.",nave:"شبستان مرکزی: از چهار شبستان جانبی بلندتر و گسترده‌تر است و نقش اصلی را در سازمان‌دهی فضای داخلی دارد.",side:"شبستان‌های جانبی: چهار شبستان طولی در دو سوی شبستان مرکزی؛ در مجموع پنج شبستان طولی.",trans:"ترانسپت (محور عرضی): پلان را به شکل صلیب درمی‌آورد و ارتباط بخش‌های مختلف ساختمان را برقرار می‌کند.",entry:"ورودی: نمای جلال در ضلع جنوبی، ورودی اصلی در طرح گائودی است. حرکت از ورودی به سمت محراب، از فضای عمومی‌تر به بخش مقدس کلیسا می‌رسد."};
+const sel=g=>{$$("#plan .hot").forEach(x=>x.classList.toggle("on",x===g));$("#planInfo").textContent=PI[g.dataset.k]};
+$$("#plan .hot").forEach(g=>{g.onclick=()=>sel(g);g.onkeydown=e=>(e.key==="Enter"||e.key===" ")&&(e.preventDefault(),sel(g));g.onfocus=()=>sel(g)});
+/* ---------- ch4 towers ---------- */
+const T=[];for(let i=0;i<12;i++)T.push({g:"ap",h:90});for(let i=0;i<4;i++)T.push({g:"ev",h:150});T.push({g:"ma",h:185},{g:"je",h:245});
+const order=[0,1,2,3,12,13,4,5,6,7,14,15,16,17,8,9,10,11].map((n,k)=>({...T[n],k}));
+// reorder: apostles flank, evangelists/Mary/Jesus central
+const lay=[["ap"],["ap"],["ap"],["ap"],["ev"],["ev"],["ap"],["ap"],["ap"],["ap"],["ma"],["je"],["ev"],["ev"],["ap"],["ap"],["ap"],["ap"]];
+const hs={ap:90,ev:150,ma:185,je:245},svg=$("#tw"),NS="http://www.w3.org/2000/svg";
+lay.forEach((l,i)=>{const g=l[0],h=hs[g],x=20+i*34,w=24,y=265-h;const p=document.createElementNS(NS,"path");
+ p.setAttribute("d","M"+x+" 265V"+(y+16)+"L"+(x+w/2)+" "+y+"L"+(x+w)+" "+(y+16)+"V265Z");p.setAttribute("class","tw");p.dataset.g=g;svg.append(p)});
+const TI={all:"طرح گائودی: ۱۸ برج با سلسله‌مراتب ارتفاعی که نگاه را به بلندترین نقطه هدایت می‌کند.",ap:"دوازده برج مربوط به حواریون.",ev:"چهار برج مربوط به انجیل‌نویسان.",ma:"یک برج برای مریم مقدس.",je:"بلندترین برج برای مسیح؛ ارتفاع برج مرکزی پس از تکمیل صلیب ۱۷۲٫۵ متر ذکر شده است. ساخت بخش‌هایی از پروژه ادامه دارد."};
+$$("#twBtns .b").forEach(b=>b.onclick=()=>{$$("#twBtns .b").forEach(x=>x.classList.toggle("on",x===b));const g=b.dataset.g;
+ $$(".tw",svg).forEach(p=>{p.classList.toggle("on",g!=="all"&&p.dataset.g===g);p.classList.toggle("off",g!=="all"&&p.dataset.g!==g)});$("#twInfo").textContent=TI[g]});
+/* facade cards: tap to open on touch */
+$$(".fac article").forEach(a=>a.addEventListener("click",()=>{$$(".fac article").forEach(x=>x.classList.toggle("on",x===a&&!x.classList.contains("on")))}));
+/* ---------- ch6 polygon ---------- */
+const poly=$("#poly"),pr=$("#polyR");const SIDES=[4,6,8,12,16];
+const dp=()=>{const n=SIDES[Math.min(4,Math.floor(pr.value/20.01))];let pts=[];for(let i=0;i<n;i++){const a=i/n*6.2832-1.5708;pts.push((100+80*Math.cos(a)).toFixed(1)+","+(100+80*Math.sin(a)).toFixed(1))}poly.setAttribute("points",pts.join(" "));$("#polyN").textContent=n+" ضلع"};
+pr.oninput=dp;dp();
+/* ---------- ch7 geometry ---------- */
+const hyp=$("#hyp"),N=36;let ls=[];for(let i=0;i<N;i++){const l=document.createElementNS(NS,"line");l.setAttribute("stroke","var(--terra)");l.setAttribute("stroke-width",".9");hyp.append(l);ls.push(l)}
+const dh=v=>{const R=90,tw=v/100*1.25;ls.forEach((l,i)=>{const a=i/N*6.2832,b=a+tw;l.setAttribute("x1",150+R*Math.cos(a));l.setAttribute("y1",50+R*Math.sin(a)*.25);l.setAttribute("x2",150+R*Math.cos(b));l.setAttribute("y2",250+R*Math.sin(b)*.25)})};
+const hr=$("#hypR");hr.oninput=()=>dh(hr.value);dh(0);let ph=0,run=true;hr.addEventListener("pointerdown",()=>run=false);
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&run){const t0=performance.now();(function f(t){if(!run)return;const k=Math.min(1,(t-t0)/3000);hr.value=k*70;dh(hr.value);if(k<1)requestAnimationFrame(f)})(t0)}}).observe(hyp);
+const par=$("#par"),M=18;let pl=[];for(let i=0;i<=M;i++)for(let j=0;j<2;j++){const l=document.createElementNS(NS,"line");l.setAttribute("stroke",j?"var(--gold)":"var(--terra)");l.setAttribute("stroke-width",".9");par.append(l);pl.push(l)}
+const pp=(u,v,h)=>{const z=h*(1-2*u)*(1-2*v)*-1;return[60+u*150+v*60,230-v*90-z]};
+const dpar=k=>{const h=k*.8;pl.forEach((l,n)=>{const i=Math.floor(n/2)/M,j=n%2,a=j?pp(0,i,h):pp(i,0,h),b=j?pp(1,i,h):pp(i,1,h);l.setAttribute("x1",a[0]);l.setAttribute("y1",a[1]);l.setAttribute("x2",b[0]);l.setAttribute("y2",b[1])})};
+const pR=$("#parR");pR.oninput=()=>dpar(pR.value);dpar(60);
+/* ---------- ch8 light ---------- */
+const bm=$("#beam"),lr=$("#ltR");const dl=()=>{const s=(lr.value-50)*1.6;bm.setAttribute("points",(100+s*.2)+",0 "+(200+s*.2)+",0 "+(240+s)+",200 "+(40+s)+",200")};lr.oninput=dl;dl();
+})();
+</script>
+</body></html>
